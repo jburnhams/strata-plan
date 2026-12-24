@@ -187,7 +187,7 @@ export const RoomTable: React.FC = () => {
         onValidationClick={handleValidationClick}
       />
       <table className="room-table w-full border-collapse">
-        <thead className="sticky top-0 z-10 bg-white shadow-sm">
+        <thead className="sticky top-0 z-10 bg-white shadow-xs">
           <tr className="bg-gray-50 border-b border-gray-300">
             {renderHeader('Room Name', 'name', '150px')}
             {renderHeader('Length', 'length', '80px')}

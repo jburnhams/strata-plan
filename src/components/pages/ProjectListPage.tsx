@@ -131,7 +131,7 @@ export function ProjectListPage() {
 
             {/* New Project Card */}
             <div
-              className="aspect-[4/3] border-2 border-dashed border-gray-300 rounded-lg flex flex-col items-center justify-center p-6 cursor-pointer hover:border-blue-500 hover:bg-blue-50 transition-colors bg-white/50"
+              className="aspect-4/3 border-2 border-dashed border-gray-300 rounded-lg flex flex-col items-center justify-center p-6 cursor-pointer hover:border-blue-500 hover:bg-blue-50 transition-colors bg-white/50"
               onClick={handleCreateNew}
             >
                <Plus className="h-12 w-12 text-gray-300 mb-2" />

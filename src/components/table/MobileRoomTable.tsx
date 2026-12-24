@@ -26,9 +26,9 @@ export function MobileRoomTable() {
 
   return (
     <div className="flex flex-col h-full bg-muted/10">
-      <div className="p-4 flex items-center justify-between bg-background border-b shadow-sm z-10">
+      <div className="p-4 flex items-center justify-between bg-background border-b shadow-xs z-10">
         <h2 className="font-semibold text-lg">Rooms ({currentFloorplan.rooms.length})</h2>
-        <Button size="sm" onClick={handleAddRoom} className="gap-1 rounded-full shadow-sm">
+        <Button size="sm" onClick={handleAddRoom} className="gap-1 rounded-full shadow-xs">
           <Plus className="h-4 w-4" />
           Add Room
         </Button>

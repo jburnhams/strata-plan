@@ -67,7 +67,7 @@ export function TopToolbar({ className }: TopToolbarProps) {
   return (
     <header
       className={cn(
-        "h-12 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 flex items-center px-4 justify-between",
+        "h-12 border-b bg-background/95 backdrop-blur-sm supports-backdrop-filter:bg-background/60 flex items-center px-4 justify-between",
         className
       )}
       data-testid="top-toolbar"

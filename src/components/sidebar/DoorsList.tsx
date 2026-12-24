@@ -104,7 +104,7 @@ export function DoorsList({ className, defaultOpen = false }: DoorsListProps) {
            <Button
              variant="ghost"
              size="icon"
-             className={cn("h-6 w-6 rounded-sm", !isGrouped && "bg-background shadow-sm")}
+             className={cn("h-6 w-6 rounded-sm", !isGrouped && "bg-background shadow-xs")}
              onClick={() => setIsGrouped(false)}
              title="Flat List"
            >
@@ -113,7 +113,7 @@ export function DoorsList({ className, defaultOpen = false }: DoorsListProps) {
            <Button
              variant="ghost"
              size="icon"
-             className={cn("h-6 w-6 rounded-sm", isGrouped && "bg-background shadow-sm")}
+             className={cn("h-6 w-6 rounded-sm", isGrouped && "bg-background shadow-xs")}
              onClick={() => setIsGrouped(true)}
              title="Group by Room"
            >

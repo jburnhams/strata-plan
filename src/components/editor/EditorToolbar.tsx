@@ -66,7 +66,7 @@ export function EditorToolbar() {
   );
 
   return (
-    <div className="absolute top-4 left-4 flex flex-col gap-1 p-1 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border rounded-md shadow-sm z-10" data-testid="editor-toolbar">
+    <div className="absolute top-4 left-4 flex flex-col gap-1 p-1 bg-background/95 backdrop-blur-sm supports-backdrop-filter:bg-background/60 border rounded-md shadow-xs z-10" data-testid="editor-toolbar">
       <ToolButton tool="select" icon={<MousePointer2 className="h-4 w-4" />} label="Select" shortcut="S" />
       <ToolButton tool="pan" icon={<Hand className="h-4 w-4" />} label="Pan" shortcut="H" />
       <Separator className="my-1" />

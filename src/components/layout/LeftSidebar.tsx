@@ -156,7 +156,7 @@ export function LeftSidebar({ className }: LeftSidebarProps) {
                             aria-selected={isSelected}
                         >
                             <div
-                                className="w-3 h-3 rounded-full border shadow-sm"
+                                className="w-3 h-3 rounded-full border shadow-xs"
                                 style={{ backgroundColor: room.color ?? '#ccc' }}
                             />
                             <span className="truncate flex-1">{room.name}</span>

@@ -74,7 +74,7 @@ export const TableControls: React.FC<TableControlsProps> = ({
             placeholder="Search rooms..."
             value={searchTerm}
             onChange={(e) => onSearchChange(e.target.value)}
-            className="pl-8 pr-3 py-1 text-sm border border-gray-300 rounded shadow-sm focus:outline-none focus:ring-1 focus:ring-blue-500 w-48"
+            className="pl-8 pr-3 py-1 text-sm border border-gray-300 rounded shadow-xs focus:outline-hidden focus:ring-1 focus:ring-blue-500 w-48"
           />
         </div>
 
@@ -84,7 +84,7 @@ export const TableControls: React.FC<TableControlsProps> = ({
           <select
             value={filterType}
             onChange={(e) => onFilterTypeChange(e.target.value as RoomType | 'all')}
-            className="pl-8 pr-3 py-1 text-sm border border-gray-300 rounded shadow-sm focus:outline-none focus:ring-1 focus:ring-blue-500 bg-white"
+            className="pl-8 pr-3 py-1 text-sm border border-gray-300 rounded shadow-xs focus:outline-hidden focus:ring-1 focus:ring-blue-500 bg-white"
           >
             {ROOM_TYPES.map((type) => (
               <option key={type} value={type}>
@@ -98,7 +98,7 @@ export const TableControls: React.FC<TableControlsProps> = ({
       <div className="flex gap-2">
         <button
           onClick={onAutoLayout}
-          className="px-3 py-1 text-sm text-gray-700 bg-white border border-gray-300 rounded shadow-sm hover:bg-gray-50 transition-colors"
+          className="px-3 py-1 text-sm text-gray-700 bg-white border border-gray-300 rounded shadow-xs hover:bg-gray-50 transition-colors"
           title="Reset room positions to a linear layout"
         >
           Re-layout
