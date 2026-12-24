@@ -39,7 +39,7 @@ export function ProjectCard({
   return (
     <Card className="overflow-hidden hover:shadow-md transition-shadow group relative">
       <div
-        className="aspect-[4/3] bg-gray-100 relative cursor-pointer group-hover:opacity-95 transition-opacity"
+        className="aspect-4/3 bg-gray-100 relative cursor-pointer group-hover:opacity-95 transition-opacity"
         onClick={onOpen}
       >
         {project.thumbnailDataUrl ? (
@@ -56,7 +56,7 @@ export function ProjectCard({
 
         {/* Hover overlay with quick open button */}
         <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-200">
-            <Button variant="secondary" size="sm" className="shadow-sm">
+            <Button variant="secondary" size="sm" className="shadow-xs">
                 Open Project
             </Button>
         </div>

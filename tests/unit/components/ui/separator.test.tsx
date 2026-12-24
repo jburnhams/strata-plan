@@ -7,7 +7,7 @@ describe('Separator', () => {
     render(<Separator data-testid="sep" />);
     const sep = screen.getByTestId('sep');
     expect(sep).toBeInTheDocument();
-    expect(sep).toHaveClass('h-[1px]');
+    expect(sep).toHaveClass('h-px');
   });
 
   it('renders vertical separator', () => {

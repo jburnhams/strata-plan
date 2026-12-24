@@ -73,7 +73,7 @@ export function ColorSchemeDialog({ open, onOpenChange }: ColorSchemeDialogProps
               {(Object.keys(selectedScheme.roomTypeColors) as RoomType[]).slice(0, 8).map(type => (
                 <div key={type} className="flex flex-col items-center">
                   <div
-                    className="w-8 h-8 rounded border shadow-sm"
+                    className="w-8 h-8 rounded border shadow-xs"
                     style={{ backgroundColor: selectedScheme.roomTypeColors[type] }}
                     title={type}
                   />

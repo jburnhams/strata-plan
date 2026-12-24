@@ -25,7 +25,7 @@ function DoorSwingPreview({ type, swing, handleSide }: { type: DoorType; swing: 
     <div className="w-full h-24 border rounded bg-muted/20 flex items-center justify-center p-4" data-testid="door-swing-preview">
        <svg viewBox="0 0 100 100" className="w-16 h-16 stroke-foreground fill-none stroke-2">
          {/* Wall */}
-         <line x1="0" y1="50" x2="100" y2="50" className="stroke-muted-foreground stroke-[4]" />
+         <line x1="0" y1="50" x2="100" y2="50" className="stroke-muted-foreground stroke-4" />
 
          {/* Door Frame/Opening */}
          <line x1="30" y1="50" x2="30" y2="40" />
