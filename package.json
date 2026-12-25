@@ -5,7 +5,7 @@
   "type": "module",
   "description": "StrataPlan - Browser-based, offline-first floorplan application for creating professional 3D floorplans from room measurements",
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "vite",
