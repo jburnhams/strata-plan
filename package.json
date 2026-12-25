@@ -78,7 +78,7 @@
     "jest": "^30.5.2",
     "jest-canvas-mock": "^2.5.8",
     "jest-environment-jsdom": "^30.5.2",
-    "jsdom": "31.2.0",
+    "jsdom": "31.3.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "ts-jest": "^29.4.15",
